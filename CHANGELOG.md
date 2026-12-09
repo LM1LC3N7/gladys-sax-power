@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of SAX Power (with its trademark notice)
@@ -44,6 +46,7 @@ the notes of the version's GitHub Release.
 - After a restart of the container, the first read waits the interval and one
   minute after the last read.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-sax-power/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-sax-power/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-sax-power/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-sax-power/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-sax-power/releases/tag/v0.1.1
