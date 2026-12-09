@@ -99,6 +99,7 @@
 - **Units**: only those of `DEVICE_FEATURE_UNITS_BY_CATEGORY`: % for
   battery-storage, °C for temperature-sensor, W for energy-production-sensor,
   none for unknown (the unit in the name).
+- Logo (2026-12-09): official, header of sax-power.net (sax-logo-standard.svg); imprint and AGB have no logo or brand clause; owner SAX Power GmbH read in the footer.
 
 ## Next patch
 

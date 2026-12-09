@@ -37,3 +37,5 @@ battery.
 Apache-2.0 (see `LICENSE`). Register map ported from
 [sax_battery_ha](https://github.com/matfroh/sax_battery_ha) (Apache-2.0); see
 `THIRD_PARTY_NOTICES.md`.
+
+SAX Power and its logo are trademarks of SAX Power GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by SAX Power GmbH.

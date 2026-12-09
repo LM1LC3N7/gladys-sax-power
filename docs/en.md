@@ -109,3 +109,5 @@ published.
 - /data unreadable: the file is left as it is, no battery is named after its
   address (a battery identified by its serial number is still read); restart
   the integration.
+
+SAX Power and its logo are trademarks of SAX Power GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by SAX Power GmbH.

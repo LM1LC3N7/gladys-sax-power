@@ -114,3 +114,5 @@ est tenue pour inconnue et n'est jamais publiée.
 - /data illisible : le fichier est laissé tel quel, aucune batterie ne prend le
   nom de son adresse (une batterie identifiée par son numéro de série reste
   lue) ; redémarrez l'intégration.
+
+SAX Power et son logo sont des marques de SAX Power GmbH. Cette intégration est non officielle, sans lien avec SAX Power GmbH ni approuvée par SAX Power GmbH.

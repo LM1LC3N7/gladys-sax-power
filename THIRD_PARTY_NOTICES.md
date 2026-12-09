@@ -231,3 +231,5 @@ copied.
    See the License for the specific language governing permissions and
    limitations under the License.
 ```
+
+SAX Power and its logo are trademarks of SAX Power GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by SAX Power GmbH.
